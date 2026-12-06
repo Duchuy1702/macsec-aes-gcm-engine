@@ -1,0 +1,7 @@
+*.vvp
+sim/work/
+sim/transcript
+*.wlf
+*.vcd
+obj_dir/
+__pycache__/
